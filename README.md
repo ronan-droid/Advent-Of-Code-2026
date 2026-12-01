@@ -1,4 +1,4 @@
-# test
+# Advent Of Code 2026
 
 Welcome to the Advent of Code[^aoc] Kotlin project created by [ronan-droid][github] using the [Advent of Code Kotlin Template][template] delivered by JetBrains.
 
